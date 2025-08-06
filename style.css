@@ -1,0 +1,176 @@
+.tombol {
+  border-radius: 2.78px;
+  width: 89.55px;
+  height: 36.49px;
+  background-color: #4caf4f;
+  gap: 6.96px;
+  color: white;
+  outline: none;
+  border: none;
+}
+.text-warna {
+  color: #4caf4f;
+}
+.hero-section {
+  background-color: #f5f7fa;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #4caf50 !important;
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+}
+.hero {
+  background-color: #f5f7fa;
+  padding: 80px 0;
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+}
+
+.client-section {
+  min-height: 50vh;
+  padding-top: 80px;
+}
+.gambar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 86px;
+}
+.manage-page {
+  min-height: 40vh;
+  padding-top: 10px;
+  align-items: center;
+}
+
+.card-img-top {
+  width: 50%;
+  height: 50px;
+  object-fit: contain;
+  border: none;
+  outline: none;
+}
+
+.unseen {
+  display: flex;
+  align-items: center;
+  min-height: 40vh;
+}
+
+.py-5 {
+  background-color: #f5f7fa;
+  display: flex;
+  align-items: center;
+  min-height: 30vh;
+}
+
+.warna-nama {
+  color: #4caf4f;
+  font-size: large;
+}
+
+.card-body {
+  border: none;
+}
+
+/* —— Kartu blog khusus —— */
+.blog-card {
+  max-width: 350px; /* batasi lebar agar proporsional */
+  margin-inline: auto; /* pusatkan di kolom sempit */
+  border-radius: 1rem;
+}
+
+.blog-card img {
+  object-fit: cover; /* gambar selalu memenuhi lebar */
+  height: 220px; /* tinggi tetap; ubah sesuai selera */
+  border-radius: 10px;
+}
+
+.blog-card .overlay {
+  position: relative;
+  top: -40px; /* naik ±40 px, menindih gambar */
+  margin-inline: 1rem;
+  border-radius: 0.75rem;
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.btn-green {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.footer {
+  background-color: #263238;
+  color: white;
+  padding: 50px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-left,
+.footer-middle,
+.footer-right,
+.footer-subscribe {
+  flex: 1 1 200px;
+}
+
+.footer-left .logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin: 6px 0;
+}
+
+.footer ul li a {
+  color: #bbb;
+  text-decoration: none;
+}
+
+.footer ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-subscribe input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
